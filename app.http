@@ -1,0 +1,35 @@
+### Signup
+POST http://localhost:5000/api/auth/signup
+Content-Type: application/json
+
+{
+  "name": "ramu",
+  "email": "ramu@23.com",
+  "password": "p123"
+}
+
+### Login
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "name": "ramu",
+  "password": "p123"
+}
+
+### Get All Events
+GET http://localhost:5000/api/events
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTA2ZWRiMmJmODc3NGFkMDhiMDNhOCIsImlhdCI6MTc3MTA3MzI3NCwiZXhwIjoxNzcxNjc4MDc0fQ.tH69yT0wZEBPwFW75zlS4moOGe1dplVrzAZG6U-z39s
+Content-Type: application/json
+
+### Register for Event
+POST http://localhost:5000/api/registrations/69906d53f30eb76f76adc61e/register
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTA2ZWRiMmJmODc3NGFkMDhiMDNhOCIsImlhdCI6MTc3MTA3MzI3NCwiZXhwIjoxNzcxNjc4MDc0fQ.tH69yT0wZEBPwFW75zlS4moOGe1dplVrzAZG6U-z39s
+Content-Type: application/json
+
+
+
+### Get Registered Users for Event
+GET http://localhost:5000/api/registrations/event/69906d53f30eb76f76adc61e/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTA2ZWRiMmJmODc3NGFkMDhiMDNhOCIsImlhdCI6MTc3MTA3MzI3NCwiZXhwIjoxNzcxNjc4MDc0fQ.tH69yT0wZEBPwFW75zlS4moOGe1dplVrzAZG6U-z39s
+Content-Type: application/json
